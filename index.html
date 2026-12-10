@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPV para Taller Mecánico de Coches y Recambios en Windows | Guía Operativa</title>
+  <meta name="description" content="Cómo gestionar mano de obra, piezas pequeñas, datos fiscales de clientes y cierres de caja en un taller mecánico con software TPV local en Windows y VeriFactu.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://relojwallapoper-a11y.github.io/tpv-taller-mecanico-recambios-windows/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="TPV para Taller Mecánico de Coches y Recambios en Windows">
+  <meta property="og:description" content="Organiza repuestos, mano de obra y facturación local en Windows sin cuotas fijas ni cortes por WiFi en la nave.">
+  <meta property="og:url" content="https://relojwallapoper-a11y.github.io/tpv-taller-mecanico-recambios-windows/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPV para Taller Mecánico de Coches y Recambios en Windows">
+  <meta name="twitter:description" content="Flujo de mostrador para talleres de coches y recambios: stock por código de barras, facturas combinadas y VeriFactu.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "TPV para Taller Mecánico de Coches y Recambios en Windows",
+    "description": "Guía operativa para talleres mecánicos sobre facturación combinada de mano de obra y recambios, control de piezas pequeñas y VeriFactu en Windows.",
+    "inLanguage": "es",
+    "mainEntityOfPage": "https://relojwallapoper-a11y.github.io/tpv-taller-mecanico-recambios-windows/",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Carrito5 TPV Taller Mecánico",
+      "operatingSystem": "Windows",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://www.carrito5.com/tpv-taller-coches.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo separar mano de obra y recambios en una misma factura del taller?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se dan de alta las tarifas de mano de obra como servicios y los recambios como artículos con su stock y código de barras, permitiendo emitir una factura combinada con desglose claro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Funciona el TPV del taller si falla el WiFi en la nave?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Trabajando en local sobre Windows con Carrito5, el mostrador puede cobrar, consultar stock y emitir tickets sin depender de la conexión a internet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué plazos tiene VeriFactu para talleres mecánicos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El calendario vigente del RD 1007/2023 fija el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Posibles menciones a un aplazamiento a 2028 no están publicadas de forma firme en el BOE."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: #111827;
+      color: #f8fafc;
+      padding: 2.25rem 1.25rem;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+    nav { margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { color: #fcd34d; text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 2rem 0 3.5rem; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.85rem; line-height: 1.25; }
+    h2 { margin-top: 0; color: #0f172a; font-size: 1.35rem; }
+    .lead { color: #cbd5e1; margin: 0; font-size: 1.05rem; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: #92400e;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 0.7rem; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; }
+    a { color: var(--accent); font-weight: 500; }
+    ul, ol { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    footer { border-top: 1px solid var(--border); padding: 1.5rem 0; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Software TPV para taller mecánico de coches y recambios en Windows</h1>
+      <p class="lead">Cómo unificar mano de obra, stock de repuestos, fichas de clientes y cierre de caja diario sin depender de conexión estable en la nave.</p>
+      <nav aria-label="Navegación principal">
+        <a href="./">Inicio</a>
+        <a href="./cierre-y-recambios.html">Piezas pequeñas y cierre de caja</a>
+        <a href="https://github.com/relojwallapoper-a11y/tpv-taller-mecanico-recambios-windows">Repositorio GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <span class="badge">Taller y recambios en local</span>
+      <h2>Cuatro problemas reales en el mostrador del taller</h2>
+      <p>
+        Cuando entran varios vehículos en la misma mañana, apuntar recambios y horas en partes de papel acaba generando errores al cobrar.
+        En la práctica, la mayoría de talleres pequeños se topan con los mismos fallos:
+      </p>
+      <ul>
+        <li><strong>Mano de obra mezclada con repuestos:</strong> sin líneas diferenciadas es difícil revisar qué parte corresponde a horas de elevador y qué parte a piezas sustituidas.</li>
+        <li><strong>Piezas pequeñas sin descontar:</strong> bombillas, fusibles, abrazaderas o aditivos salen del almacén sin pasar por inventario.</li>
+        <li><strong>Datos fiscales repetidos:</strong> pedir y teclear cada vez el NIF y dirección de empresas o conductores habituales retrasa la entrega del coche.</li>
+        <li><strong>Cobertura irregular en el taller:</strong> dentro de naves con chapa metálica o sótanos, depender solo de programas web puede dejar colgado el cobro.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Flujo operativo con Carrito5 en el ordenador del taller</h2>
+      <p>
+        El <a href="https://www.carrito5.com/tpv-taller-coches.html">software TPV para taller mecánico de coches y recambios</a> de Carrito5
+        trabaja instalado en local sobre Windows para mantener el mostrador ágil incluso sin conexión:
+      </p>
+      <ol>
+        <li><strong>Alta rápida de servicios y piezas:</strong> define referencias de mano de obra por hora o servicio cerrado junto a tu catálogo de recambios.</li>
+        <li><strong>Factura combinada en un paso:</strong> agrupa piezas sustituidas y trabajo realizado en un mismo ticket o factura con desglose de IVA.</li>
+        <li><strong>Control de stock con lector EAN-13:</strong> lee códigos de barras en cajas de filtros, pastillas o lubricantes al dar entrada de proveedor y al cobrar.</li>
+        <li><strong>Clientes guardados:</strong> conserva datos fiscales de particulares, autónomos y flotas para facturar en segundos.</li>
+      </ol>
+      <p>
+        Si además gestionas reparaciones rápidas en otros vehículos o piezas sueltas en mostrador, puedes ver flujos parecidos en el
+        <a href="https://www.carrito5.com/tpv-tienda-bicicletas.html">TPV para taller de bicicletas y reparaciones</a> o en el
+        <a href="https://www.carrito5.com/tpv-ferreteria.html">control de tornillería y piezas pequeñas en ferretería</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Opciones de licencia y costes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Precio</th>
+            <th>Facturas al mes</th>
+            <th>Artículos, clientes y proveedores</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Plan Inicio (Windows local)</td>
+            <td>Gratis (0 EUR/mes)</td>
+            <td>Hasta 50 facturas/mes</td>
+            <td>Ilimitados</td>
+          </tr>
+          <tr>
+            <td>Licencia Perpetua Local</td>
+            <td>333 EUR (pago único)</td>
+            <td>Sin límite</td>
+            <td>Ilimitados</td>
+          </tr>
+          <tr>
+            <td>Cuanube (alternativa nube)</td>
+            <td>99,99 EUR/mes</td>
+            <td>Sin límite</td>
+            <td>Ilimitados</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Amplía la operativa paso a paso en la página de <a href="./cierre-y-recambios.html">control de piezas pequeñas, cierres Z y VeriFactu</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Plazos de VeriFactu (RD 1007/2023) para talleres</h2>
+      <ul>
+        <li><strong>Sociedades mercantiles:</strong> plazo vigente el <strong>1 de enero de 2027</strong>.</li>
+        <li><strong>Autónomos:</strong> plazo vigente el <strong>1 de julio de 2027</strong>.</li>
+        <li><strong>Aclaración sobre aplazamientos:</strong> cualquier anuncio público sobre un posible traslado a octubre de 2028 no está publicado de forma firme en el BOE, por lo que conviene preparar la facturación del taller con las fechas vigentes.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container">
+    Guía técnica sobre gestión de mostrador y recambios para taller mecánico con <a href="https://www.carrito5.com/tpv-taller-coches.html">Carrito5 TPV Taller</a>.
+  </footer>
+</body>
+</html>
